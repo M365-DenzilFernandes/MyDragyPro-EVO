@@ -120,6 +120,8 @@ Still stuck? Tell us on [Discord](https://discord.mydragypro.com) which other mo
 
 A big thank you to **Carpe Diem** for the testing and feedback all the way through. We met driving LA Canyons in Assetto Corsa, became good friends as fellow Canadians, and have both made the move to EVO.
 
+Thanks also to [assetto.club](https://assetto.club) for their servers. I spent the past two weeks testing on them, and without them it would have been hard to get MyDragyPro working on large servers.
+
 ## Support the project
 
 MyDragyPro is made by DNO. You can support it on [Patreon](https://www.patreon.com/c/DNO1320), or join us on [Discord](https://discord.mydragypro.com).
