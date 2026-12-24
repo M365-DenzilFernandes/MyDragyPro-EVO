@@ -1,0 +1,129 @@
+# MyDragyPro: Free Roam Companion
+
+**Find your friends on a 40 x 40 km map, follow their chat, and navigate to them, all from a phone inside Assetto Corsa EVO.**
+
+### [⬇ Download the latest version](../../releases/latest)
+
+[Install](#install) · [Troubleshooting](#troubleshooting) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
+
+![In the car on a forest road, a new best 0-100 km/h run of 3.60 seconds with split times, under a purple timer header](images/1-New-Best.jpg)
+
+Free Roam is 40 x 40 km with hundreds of drivers online. MyDragyPro helps you find your people in it. Star the drivers you care about, and the phone does the rest.
+
+## What it does
+
+### Find your friends
+
+- **Drivers:** see who's in the lobby, how far away they are, and what they're driving.
+- **Chat:** show only messages from your favorites, instead of scrolling through the whole server.
+- **Pop out:** put the driver list and chat anywhere on your screen.
+
+<p align="center"><img src="images/8-Drivers.jpg" width="300" alt="Drivers page listing 163 drivers in the lobby, sorted by nearest, with each driver's car and distance"></p>
+
+The Drivers page lists the whole lobby, nearest first, with a picture of each car. Search for a name, star your friends, find someone on the map, teleport to them or set a route, so you spend less time looking and more time driving together.
+
+<p align="center"><img src="images/11-Chat-Search.jpg" width="300" alt="Chat page searching for assetto.club, with 3 messages found"></p>
+
+Search the chat for a word or a name and see how many messages match, so you can find that link or invite without scrolling back through everything.
+
+![Chat and Drivers popped out side by side on the left of the screen, with the phone on the right listing favorites online and the closest drivers](images/13-Pop-Out.jpg)
+
+Pop out Chat and Drivers, drag them where you like, and keep reading the chat while you watch who's near. The phone stays free for your favorites, the map or anything else, so you don't have to keep switching tabs.
+
+### See everyone on the map
+
+Spot other drivers on a live map of the server, then navigate or teleport to them in a tap. Expand the map to see where the crowd is at a glance, with your favorite places listed beside it.
+
+![The expanded map with dozens of drivers across the server and the list of favorite places beside it](images/6-Full-map.jpg)
+
+![The zoomed-in map with labelled places and a card for a driver 180 m away in a Toyota Supra MKIV](images/12-Driver-Card.jpg)
+
+Pick a driver on the map and a card shows their car and how far away they are. From the card you can star them, find them on the map, teleport to them or navigate there, without going back to a list.
+
+### Drive there
+
+Search places, set a route, and see a dashed trail of where you've been. You can also right-click anywhere on the map to drop a pin and get a route to it. The map can show aerial photos too, with a dark version for night.
+
+![A purple Audi RS 6 at the Nürburgring with the Nav page showing a route and a dashed trail](images/5-Nurburgring.jpg)
+
+<p align="center"><img src="images/2-Route-and-Trail.jpg" width="300" alt="Nav page with a solid route line, a dashed trail with donuts, and pills showing 320 m to go and a 770 m trail"></p>
+
+The solid line leads to your destination and the dashed one shows where you've driven, donuts and all. Each has a pill with its distance and an X to clear it, so you can find your way there and retrace it.
+
+### Time your runs
+
+- **Dragy timer:** eight modes, from 0-60 mph and 0-100 km/h to the 1/4 and 1/2 mile.
+- **Split times:** see the time at each step of the run, so you know where you gained or lost.
+- **New best at a glance:** the header turns purple and shows how much faster you were.
+- **Slope check:** works on nearly every road. A downhill of more than 1% doesn't count, so your best is a fair one. If the slope can't be checked, the run counts but is marked.
+- **Achievements:** 12 badges and 55 levels to earn, across 77 cars. Earned badges light up and your progress shows under each one, so there's always a next goal to chase.
+
+### Make it yours
+
+- **Widgets:** tires, pedals, speed, RPM, boost and G-force, placed where you like.
+- **Colors:** five schemes, or pick your own, with a color per tab. Match the app to your car: drag to any color, and the light and dark shades are made for you, with text kept readable.
+
+![A purple Audi RS 6 at the Nürburgring with the speed, G-force, boost, RPM, tire and pedal widgets around the screen and the Dash page open](images/10-Widgets.jpg)
+
+Put speed, G-force, boost, RPM, tire pressures and temperatures, and pedals around your screen, and switch each one on or off from the Dash page. You see what your car is doing without taking your eyes far off the road.
+
+| Dash | Achievements | Colors |
+| :---: | :---: | :---: |
+| <img src="images/4-Dash.jpg" width="260" alt="Dash page with the timer, widgets and run modes"> | <img src="images/3-Achievements.jpg" width="260" alt="Achievements page with badges"> | <img src="images/7-My-Color.jpg" width="260" alt="Color settings with a palette for your own color"> |
+
+<p align="center"><img src="images/9-Tab-Colors.jpg" width="300" alt="More colors settings with a row of color circles for Drivers, Nav, Trail, Chat and Car"></p>
+
+Give Drivers, Nav, Chat, Car and your trail their own color, so you can tell where you are at a glance. Choosing a color scheme sets everything back to match.
+
+## Requirements
+
+- Windows
+- Assetto Corsa EVO 0.10.2
+
+## Install
+
+1. Close the game.
+2. Download the `MyDragyPro-DNOApps` zip from the [latest release](../../releases/latest) and extract it. Don't use GitHub's "Source code" files; the app isn't in them.
+3. Press `Win + R`, paste this and press Enter:
+
+   ```
+   %USERPROFILE%\Saved Games\ACE\mods
+   ```
+
+   If Windows can't find it, start the game once, close it, and create a folder named `mods` in `Saved Games\ACE`.
+4. Move the `.kspkg` file into that folder. Don't rename it, and keep only one MyDragyPro file there.
+5. Start the game and get in a car. The phone is at the right side of the screen. Click it, or press `Ctrl + Shift + P`.
+
+**Update:** close the game, delete the old MyDragyPro `.kspkg`, and put the new one in its place.
+
+**Uninstall:** close the game and delete the MyDragyPro `.kspkg`. The game's own files are never changed.
+
+## Troubleshooting
+
+**The phone doesn't appear**
+- Check that the `.kspkg` is directly in the `mods` folder, with its original name, and that it's the only MyDragyPro file there.
+- Another mod that changes the HUD can clash with it. Move your other `.kspkg` mods out for a moment and try again.
+
+**You use ACE UI App Loader**
+- MyDragyPro and the loader replace the same two parts of the HUD, so the game may start only one of them. Use one or the other, not both.
+
+**The HUD is missing or looks wrong after a game update**
+- Delete the `.kspkg` and look for a newer version under [Releases](../../releases/latest).
+
+Still stuck? Tell us on [Discord](https://discord.mydragypro.com) which other mods you have.
+
+## Support the project
+
+MyDragyPro is made by DNO. You can support it on [Patreon](https://www.patreon.com/c/DNO1320), or join us on [Discord](https://discord.mydragypro.com).
+
+## Credits
+
+Inspired by [EvoNav](https://www.overtake.gg/downloads/evonav-free-roam-minimap-navigation.89736/) by dham97. Thank you!
+
+Aerial photos: ©GeoBasis-DE / LVermGeoRP 2026, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), [www.lvermgeo.rlp.de](https://www.lvermgeo.rlp.de) (data modified). Contains modified Copernicus Sentinel data 2025.
+
+Heights: ©GeoBasis-DE / LVermGeoRP 2025, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), [www.lvermgeo.rlp.de](https://www.lvermgeo.rlp.de) (data modified); Geobasis NRW (dl-de/zero-2-0). Taken from [Mapterhorn](https://mapterhorn.com).
+
+---
+
+Unofficial fan project, not affiliated with KUNOS Simulazioni.
