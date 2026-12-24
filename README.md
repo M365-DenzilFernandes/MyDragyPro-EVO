@@ -2,6 +2,8 @@
 
 **Find your friends on a 40 x 40 km map, follow their chat, and navigate to them, all from a phone inside Assetto Corsa EVO.**
 
+> **Free Roam only.** MyDragyPro works in Free Roam, offline or online. The phone doesn't show on the Racing HUD yet; bringing it there is in the works.
+
 ### [⬇ Download the latest version](../../releases/latest)
 
 [Install](#install) · [Troubleshooting](#troubleshooting) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
@@ -79,6 +81,7 @@ Give Drivers, Nav, Chat, Car and your trail their own color, so you can tell whe
 
 - Windows
 - Assetto Corsa EVO 0.10.2
+- Free Roam (offline or online)
 
 ## Install
 
@@ -101,6 +104,7 @@ Give Drivers, Nav, Chat, Car and your trail their own color, so you can tell whe
 ## Troubleshooting
 
 **The phone doesn't appear**
+- Make sure you're in Free Roam. The phone doesn't show in racing sessions.
 - Check that the `.kspkg` is directly in the `mods` folder, with its original name, and that it's the only MyDragyPro file there.
 - Another mod that changes the HUD can clash with it. Move your other `.kspkg` mods out for a moment and try again.
 
