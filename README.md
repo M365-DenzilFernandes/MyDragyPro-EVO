@@ -8,7 +8,7 @@
 
 Also on [assetto.club](https://assetto.club/mods/mydragypro-free-roam-companion-byoq).
 
-[Install](#install) · [Troubleshooting](#troubleshooting) · [Coming next](#coming-next) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
+[Install](#install) · [Troubleshooting](#troubleshooting) · [Known issues](#known-issues) · [Coming next](#coming-next) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
 
 ![In the car on a forest road, a new best 0-100 km/h run of 3.60 seconds with split times, under a purple timer header](images/1-New-Best.jpg)
 
@@ -123,6 +123,10 @@ Once extracted, the `.kspkg` file takes about 288 MB on your drive.
 - Delete the `.kspkg` and look for a newer version under [Releases](../../releases/latest).
 
 Still stuck? Tell us on [Discord](https://discord.mydragypro.com) which other mods you have.
+
+## Known issues
+
+- **A star can move to another driver.** You may see a favorite you never picked. The app remembers favorites by car number, and when your friend leaves or switches worlds, the game can give that number to someone else. We're working on a fix for the next version. Until then, if a name you don't know has a star, remove it and star your friend again once they're in your world.
 
 ## Coming next
 
