@@ -6,7 +6,9 @@
 
 ### [⬇ Download the latest version](../../releases/latest)
 
-[Install](#install) · [Troubleshooting](#troubleshooting) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
+Also on [assetto.club](https://assetto.club/mods/mydragypro-free-roam-companion-byoq).
+
+[Install](#install) · [Troubleshooting](#troubleshooting) · [Coming next](#coming-next) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
 
 ![In the car on a forest road, a new best 0-100 km/h run of 3.60 seconds with split times, under a purple timer header](images/1-New-Best.jpg)
 
@@ -115,6 +117,22 @@ Give Drivers, Nav, Chat, Car and your trail their own color, so you can tell whe
 - Delete the `.kspkg` and look for a newer version under [Releases](../../releases/latest).
 
 Still stuck? Tell us on [Discord](https://discord.mydragypro.com) which other mods you have.
+
+## Coming next
+
+Ideas on the list. None has a date, and some depend on what the game allows.
+
+- The phone and gauges on the Racing HUD
+- A run slip with a graph for your Dragy runs
+- Your Dragy runs drawn on the map
+- A warning widget for oncoming traffic
+- Saving your own places in Nav
+- Tire wear on the tire widget
+- Local speed limits on the map
+- Teleporting to a driver's exact position
+- A color that matches your car's paint automatically
+
+Being considered: all the map settings in one place.
 
 ## Special thanks
 
