@@ -103,6 +103,12 @@ Give Drivers, Nav, Chat, Car and your trail their own color, so you can tell whe
 
 **Uninstall:** close the game and delete the MyDragyPro `.kspkg`. The game's own files are never changed.
 
+## Why is the download so big?
+
+The map's aerial photos. There are 1,176 of them, about 221 MB of the 223 MB download, and they are what you see in the Satellite map style. They come inside the app because it can't fetch anything from the internet while you play. Everything else is tiny: without the photos the download would be around 2 MB.
+
+Once extracted, the `.kspkg` file takes about 288 MB on your drive.
+
 ## Troubleshooting
 
 **The phone doesn't appear**
