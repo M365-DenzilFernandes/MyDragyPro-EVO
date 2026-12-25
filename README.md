@@ -8,7 +8,7 @@
 
 Also on [assetto.club](https://assetto.club/mods/mydragypro-free-roam-companion-byoq).
 
-[Install](#install) · [Troubleshooting](#troubleshooting) · [Known issues](#known-issues) · [Coming next](#coming-next) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
+[Guides](guides/README.md) · [Install](#install) · [Troubleshooting](#troubleshooting) · [Known issues](#known-issues) · [Coming next](#coming-next) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
 
 ![In the car on a forest road, a new best 0-100 km/h run of 3.60 seconds with split times, under a purple timer header](images/1-New-Best.jpg)
 
@@ -97,7 +97,8 @@ Give Drivers, Nav, Chat, Car and your trail their own color, so you can tell whe
 
    If Windows can't find it, start the game once, close it, and create a folder named `mods` in `Saved Games\ACE`.
 4. Move the `.kspkg` file into that folder. Don't rename it, and keep only one MyDragyPro file there.
-5. Start the game and get in a car. The phone is at the right side of the screen. Click it, or press `Ctrl + Shift + P`.
+5. Start the game. In the Free Roam HUD settings, keep the **MiniMap** on (the app's map needs it), and turn off the game's own Speedometer and Chat, which the app replaces.
+6. Get in a car. The phone is at the right side of the screen. Click it, or press `Ctrl + Shift + P`.
 
 **Update:** close the game, delete the old MyDragyPro `.kspkg`, and put the new one in its place.
 

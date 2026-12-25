@@ -1,0 +1,53 @@
+# Widgets, car and colors
+
+## Widgets
+
+![Widgets around the screen](../images/10-Widgets.jpg)
+
+On **Dash**, switch each widget on or off: **Speed**, **RPM**, **G-Force**, **Boost**, **Tires**, **Pedals** and **Driver** (your name and car). Drag a widget to move it.
+
+### Use only what works for you
+
+You don't need everything on. Switch off what you don't use and drag the rest where you like. Two examples:
+
+- **Map and tires only:** on Nav, press **Pop out** at the top of the map and drag the map into place. On Dash, leave only **Tires** on. Then close the phone with its **X**. The map and tires stay, plus the small MyDragyPro button that opens the phone again.
+- **Map, no chat:** pop out the map but not the chat, and keep the game's own Chat off in its HUD settings.
+
+The **X** on a popped out map puts it back in the phone, so leave that one alone while you drive with the phone closed.
+
+### Which widgets for your camera view?
+
+These are suggestions. Try them and keep what you like.
+
+- **In-car view:** your dashboard already shows speed and gear, so you may want **Speed** and **RPM** off. Keep extras such as **Tires**, **Pedals** or **G-Force** in the corners, clear of the dash and mirrors.
+- **Bumper or chase view:** there's no dashboard to read, so turn **Speed** and **RPM** on. Place them low on the screen, leaving the road and your car clear.
+
+The app keeps one widget layout for all views.
+
+**Layout** lets you:
+
+- go back to the starting layout, or return to your own,
+- move G-Force together with the speedometer, and Boost together with the RPM gauge,
+- move the game's status messages.
+
+Choose KM/H or MPH, °C or °F and BAR or PSI in **Settings > Units**.
+
+## Car
+
+- **Paint:** the color of your car's picture in the Drivers list. Your car itself doesn't change.
+- **One-touch signal:** a short tap of the turn signal blinks 1 or 3 times.
+- **Light show:** Tide, Heart, Pinball, Voodoo or Police. Try it with **Test show**, and set a **Show key** to start it while driving.
+
+## Colors
+
+<p align="center"><img src="../images/7-My-Color.jpg" width="300" alt="Choosing your own color"></p>
+
+In **Settings**, pick one of five color schemes, or **My color** to mix your own.
+
+<p align="center"><img src="../images/9-Tab-Colors.jpg" width="300" alt="A color for each tab"></p>
+
+**More colors** gives Drivers, Nav, Chat, Car and your trail their own color. Choosing a scheme sets them all back.
+
+---
+
+[All guides](README.md) · Next: [Settings and help](6-settings-and-help.md)
