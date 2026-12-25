@@ -127,11 +127,15 @@ Still stuck? Tell us on [Discord](https://discord.mydragypro.com) which other mo
 ## Known issues
 
 - **A star can move to another driver.** You may see a favorite you never picked. The app remembers favorites by car number, and when your friend leaves or switches worlds, the game can give that number to someone else. We're working on a fix for the next version. Until then, if a name you don't know has a star, remove it and star your friend again once they're in your world.
+- **The RPM gauge may not match your car.** Its top end may not be your car's rev limit, so the colors and shift lights come at the wrong point. Seen on the Audi RS 6.
+- **The odometer carries into a new session.** If you leave and join again within 2 hours, even on the same server, the speedometer's distance doesn't start at zero.
 
 ## Coming next
 
 Ideas on the list. None has a date, and some depend on what the game allows.
 
+- A "Show boundary" switch on the map, with road-closed signs and a light shade outside the border
+- Making the app lighter, to help with stutter where it can
 - The phone and gauges on the Racing HUD
 - A run slip with a graph for your Dragy runs
 - Your Dragy runs drawn on the map
