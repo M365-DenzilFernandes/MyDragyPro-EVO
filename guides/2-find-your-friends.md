@@ -20,9 +20,11 @@ Each driver has up to four buttons:
 | Lightning | Teleports you to the place nearest to the driver that you have discovered |
 | Arrow | Tracks the driver live, with a line and the distance. Press it again to stop |
 
+The game can only teleport you to a place, so you arrive at the one nearest to the driver. If you're already there, the app tells you.
+
 Click a driver to see them on the map. Click your own row to go back to your car. A driver whose position isn't known yet has no lightning or arrow.
 
-> **A star on someone you don't know?** The app remembers favorites by car number, and the game can give a friend's old number to someone else. Remove the star and add your friend again. See [Known issues](../README.md#known-issues).
+A favorite is remembered by name, so the star stays with your friend when they rejoin or switch worlds. Two players with exactly the same name both show the star.
 
 ## Pop out the list and the chat
 
@@ -38,7 +40,7 @@ While the list is popped out, the phone's Drivers page shows your favorites who 
 
 - Show **All** messages, only **Server** or **Weather** messages, or only your **Favorites**.
 - **Search** for a word or a name.
-- **Quick messages** send with one tap. You can change them to your own words.
+- **Quick messages** send with one tap. You can change every one of them to your own words.
 - **World** shows which world you're in and lets you switch. **Weather** shows the weather and lets you vote when the server opens a vote.
 
 In **Settings > Chat** you can keep the game's own chat open or hide it, and choose whether long messages show in full.

@@ -17,6 +17,10 @@ Get into a car in Free Roam. The phone is at the right side of the screen. Click
 - The **X** closes it to a small MyDragyPro button, which you can drag too.
 - Hold the pointer over a button or a setting to see what it does.
 
+The first time, a short guide points out the main buttons while your car stands still. Press **Skip** to end it. To see it again, go to **Settings > System and help** and press **Start**.
+
+<p align="center"><img src="../images/16-First-Time-Guide.jpg" width="600" alt="Four steps of the first-time guide"></p>
+
 ## The five tabs
 
 | Tab | What it is for |

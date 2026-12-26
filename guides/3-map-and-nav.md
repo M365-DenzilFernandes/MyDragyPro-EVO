@@ -7,6 +7,7 @@
 - **Drag** to look around and use the **mouse wheel** to zoom.
 - The map goes back to your car by itself. Press **Follow** to go back right away.
 - **Double-click** the map for full screen, and again to leave it.
+- On the full screen, the **zoom slider** and a **scale** sit at the bottom left. For a scale on the small map, turn on **Map scale** in **Settings > Map > Window**.
 
 The buttons at the top of the map:
 
@@ -16,7 +17,7 @@ The buttons at the top of the map:
 | Home | Shows your home garage (set one first) |
 | Places | Opens the list of places |
 | Full screen | Makes the map big |
-| Map settings | Shape, size and opacity of the popped out map |
+| Map settings | Opens all the map's settings: Look, Camera and Window |
 | Pop out / Pop back in | Puts the map on your screen, or back in the phone |
 
 To move a popped out map, drag the bar along its top.
@@ -38,17 +39,31 @@ The **Nav** tab lists places. Search by name, or filter by kind (gas stations, h
 - **Star:** keeps the place in your favorites.
 - **Home:** on a garage, makes it your home.
 
+## Save this place
+
+<p align="center"><img src="../images/18-Nav-Places.jpg" width="300" alt="Nav tab with Save this place at the top of the places list"></p>
+
+Press **Save this place** at the top of the Nav list to keep the spot where your car is. Pick a kind and give it a name. The pencil on its row renames or deletes it, and the **My places** filter shows only yours. It is saved on your PC.
+
+A route leads to the exact spot. A teleport takes you to the game's nearest place.
+
+## Show boundary
+
+![Road-closed signs and a shaded area beyond the boundary](../images/15-Map-Settings.jpg)
+
+Turn on **Show boundary** in **Settings > Map > Look** to see a red sign on each road that is closed, with the land beyond it a little darker.
+
 ## Drop a pin
 
 Right-click anywhere on the map, or hold the left button still for a moment. The pin's card lets you navigate or teleport to it, or remove it.
 
 ## Trail
 
-A dashed line shows where you've driven. The **X** on the trail distance clears it. Turn the line or the distance off in **Settings > Map look**.
+A dashed line shows where you've driven. The **X** on the trail distance clears it. Turn the line or the distance off in **Settings > Map > Look**.
 
 ## Map styles
 
-**Settings > Map look** has Terrain, Satellite (aerial photos), Street and Night, and can switch to night when your headlights are on. There you also choose place icons and which names to show. **Settings > Map camera** sets how far ahead you see, auto zoom with speed, and how long the map waits before going back to your car.
+**Settings > Map > Look** has Terrain, Satellite (aerial photos), Street and Night, and can switch to night when your headlights are on. There you also choose place icons and which names to show. **Settings > Map > Camera** sets how far ahead you see, auto zoom with speed, and how long the map waits before going back to your car.
 
 ---
 

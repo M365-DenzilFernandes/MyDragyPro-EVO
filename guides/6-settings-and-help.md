@@ -2,25 +2,26 @@
 
 Press the gear at the top of the phone. Type in **Search settings** to find anything quickly.
 
+<p align="center"><img src="../images/17-Settings.jpg" width="300" alt="The first Settings page"></p>
+
 | Page | What's in it |
 | --- | --- |
 | First page | Phone scale, text size, opacity and color scheme |
+| Units | Speed and distance, temperature, tire pressure and boost |
 | More colors | A color for each tab and the trail |
-| Units | Speed, temperature and boost |
-| Map look | Style, names, icons and trail |
-| Map camera | How the map turns, zooms and follows you |
-| Map window | Shape, size and opacity of the popped out map |
+| Dash | Widget positions and status messages |
 | Drivers | Who is listed and how often positions update |
+| Map | **Look** (style, names, boundary, trail), **Camera** (how it turns, zooms and follows) and **Window** (shape and size) |
 | Chat | The game's chat and long messages |
-| Widget layout | Widget positions and status messages |
-| System and help | Sounds, map recovery, phone key, reload and About |
+| Car | Opens the Car tab |
+| System and help | Sounds, first-time guide, map recovery, phone key, reload and About |
 
 ## If something is stuck
 
 **Map missing?** Check first that the **MiniMap** is on in the game's Free Roam HUD settings.
 
 - **The map stopped or looks wrong:** Settings > System and help > **Recover Map**. **Auto-Recover Map** does this by itself.
-- **The popped out map is off the screen:** Settings > Map window > **Reset the map position**.
+- **The popped out map is off the screen:** Settings > Map > Window > **Reset the map position**.
 - **The chat looks wrong:** Settings > Chat > **Reset chat**. No messages are lost.
 - **Anything else:** Settings > System and help > **Reload HUD**.
 - **The phone doesn't appear at all:** see [Troubleshooting](../README.md#troubleshooting).

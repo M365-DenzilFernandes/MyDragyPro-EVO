@@ -40,13 +40,21 @@ Spot other drivers on a live map of the server, then navigate or teleport to the
 
 ![The expanded map with dozens of drivers across the server and the list of favorite places beside it](images/6-Full-map.jpg)
 
+![The satellite map with red road-closed signs and a darker shade beyond the boundary, beside the Map settings page](images/15-Map-Settings.jpg)
+
+Switch on **Show boundary** to see where Free Roam ends: a red sign on each closed road, and the land beyond it a little darker. All the map's settings are on one page, with Look, Camera and Window buttons.
+
+![A zoomed-in night map with road-closed signs, a zoom slider and a scale in miles](images/14-Boundary-Zoom.jpg)
+
+Zoom with the slider on the full screen map and read the scale to judge distances. Distances, temperatures and pressures follow the units you choose.
+
 ![The zoomed-in map with labelled places and a card for a driver 180 m away in a Toyota Supra MKIV](images/12-Driver-Card.jpg)
 
 Pick a driver on the map and a card shows their car and how far away they are. From the card you can star them, find them on the map, teleport to them or navigate there, without going back to a list.
 
 ### Drive there
 
-Search places, set a route, and see a dashed trail of where you've been. You can also right-click anywhere on the map to drop a pin and get a route to it. The map can show aerial photos too, with a dark version for night.
+Search places, set a route, and see a dashed trail of where you've been. You can also right-click anywhere on the map to drop a pin and get a route to it. **Save this place** keeps the spot where you are, such as a meeting point or your Dragy strip, so you can find it again. The map can show aerial photos too, with a dark version for night.
 
 ![A purple Audi RS 6 at the Nürburgring with the Nav page showing a route and a dashed trail](images/5-Nurburgring.jpg)
 
@@ -64,12 +72,22 @@ The solid line leads to your destination and the dashed one shows where you've d
 
 ### Make it yours
 
-- **Widgets:** tires, pedals, speed, RPM, boost and G-force, placed where you like.
+- **Widgets:** tires, pedals, speed, RPM, boost and G-force, placed where you like. The RPM gauge follows your car's redline, and the pedal graph can show your steering.
+- **Turn signal:** one tap blinks a set number of times, or keeps going until your steering wheel comes back.
+- **First-time guide:** a few short steps show you around.
 - **Colors:** five schemes, or pick your own, with a color per tab. Match the app to your car: drag to any color, and the light and dark shades are made for you, with text kept readable.
 
 ![A purple Audi RS 6 at the Nürburgring with the speed, G-force, boost, RPM, tire and pedal widgets around the screen and the Dash page open](images/10-Widgets.jpg)
 
 Put speed, G-force, boost, RPM, tire pressures and temperatures, and pedals around your screen, and switch each one on or off from the Dash page. You see what your car is doing without taking your eyes far off the road.
+
+![Driving a Ferrari 296 GT3 from the cockpit with the pedal and steering graph, gauges and tire widget on screen](images/19-Driving.jpg)
+
+The pedal graph shows the last seconds of throttle, brake, clutch, handbrake and steering, so you can see what your hands and feet just did.
+
+<p align="center"><img src="images/16-First-Time-Guide.jpg" width="600" alt="Four steps of the first-time guide: gauges, friends, the map and settings"></p>
+
+New to the app? The first-time guide shows you where the gauges, your friends, the map and the settings are, one short step at a time.
 
 | Dash | Achievements | Colors |
 | :---: | :---: | :---: |
@@ -127,27 +145,26 @@ Still stuck? Tell us on [Discord](https://discord.mydragypro.com) which other mo
 
 ## Known issues
 
-- **A star can move to another driver.** You may see a favorite you never picked. The app remembers favorites by car number, and when your friend leaves or switches worlds, the game can give that number to someone else. We're working on a fix for the next version. Until then, if a name you don't know has a star, remove it and star your friend again once they're in your world.
-- **The RPM gauge may not match your car.** Its top end may not be your car's rev limit, so the colors and shift lights come at the wrong point. Seen on the Audi RS 6.
-- **The odometer carries into a new session.** If you leave and join again within 2 hours, even on the same server, the speedometer's distance doesn't start at zero.
+- **Text can look small or blurry on a 1080p screen.** You can make the phone bigger in **Settings** with **Scale**, up to 1.30, though we haven't been able to try that on a 1080p screen. Sharper text is planned.
 
 ## Coming next
 
 Ideas on the list. None has a date, and some depend on what the game allows.
 
-- A "Show boundary" switch on the map, with road-closed signs and a light shade outside the border
-- Making the app lighter, to help with stutter where it can
-- The phone and gauges on the Racing HUD
+First in line:
+
 - A run slip with a graph for your Dragy runs
 - Your Dragy runs drawn on the map
+- Sharper text on 1080p screens
+
+Also on the list:
+
+- Making the app lighter, to help with stutter where it can
+- The phone and gauges on the Racing HUD
 - A warning widget for oncoming traffic
-- Saving your own places in Nav
 - Tire wear on the tire widget
 - Local speed limits on the map
-- Teleporting to a driver's exact position
 - A color that matches your car's paint automatically
-
-Being considered: all the map settings in one place.
 
 ## Special thanks
 

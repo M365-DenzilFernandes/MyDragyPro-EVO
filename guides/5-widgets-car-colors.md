@@ -4,7 +4,9 @@
 
 ![Widgets around the screen](../images/10-Widgets.jpg)
 
-On **Dash**, switch each widget on or off: **Speed**, **RPM**, **G-Force**, **Boost**, **Tires**, **Pedals** and **Driver** (your name and car). Drag a widget to move it.
+On **Dash**, switch each widget on or off: **Speed**, **RPM**, **G-Force**, **Boost**, **Tires**, **Pedals** and **Driver** (your name and car). Drag a widget to move it. Hold the pointer over **Tires** or **Pedals** to show their buttons and sliders for size and glass. The Pedals graph also has width and height sliders, and shows your steering.
+
+![The pedal and steering graph while driving](../images/19-Driving.jpg)
 
 ### Use only what works for you
 
@@ -30,12 +32,14 @@ The app keeps one widget layout for all views.
 - move G-Force together with the speedometer, and Boost together with the RPM gauge,
 - move the game's status messages.
 
-Choose KM/H or MPH, °C or °F and BAR or PSI in **Settings > Units**.
+Choose KM/H or MPH, °C or °F and BAR or PSI in **Settings > Units**. The map and distances follow them too.
+
+The RPM gauge follows your car's redline.
 
 ## Car
 
 - **Paint:** the color of your car's picture in the Drivers list. Your car itself doesn't change.
-- **One-touch signal:** a short tap of the turn signal blinks 1 or 3 times.
+- **One-touch signal:** tap the turn signal once. Choose **Blinks** to set how many times it blinks, or **Steering** so it stops after you turn the wheel past your chosen angle and come back.
 - **Light show:** Tide, Heart, Pinball, Voodoo or Police. Try it with **Test show**, and set a **Show key** to start it while driving.
 
 ## Colors
