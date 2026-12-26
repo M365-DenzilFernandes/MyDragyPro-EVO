@@ -7,7 +7,7 @@
 - **Drag** to look around and use the **mouse wheel** to zoom.
 - The map goes back to your car by itself. Press **Follow** to go back right away.
 - **Double-click** the map for full screen, and again to leave it.
-- On the full screen, the **zoom slider** and a **scale** sit at the bottom left. For a scale on the small map, turn on **Map scale** in **Settings > Map > Window**.
+- On the full screen, the **zoom slider** and a **scale** sit at the bottom left. The small map has a scale too. You can switch it off with **Map scale** in **Settings > Map > Window**.
 
 The buttons at the top of the map:
 
@@ -51,7 +51,7 @@ A route leads to the exact spot. A teleport takes you to the game's nearest plac
 
 ![Road-closed signs and a shaded area beyond the boundary](../images/15-Map-Settings.jpg)
 
-Turn on **Show boundary** in **Settings > Map > Look** to see a red sign on each road that is closed, with the land beyond it a little darker.
+The map shows a red sign on each road that is closed, with the land beyond it a little darker. You can switch this off with **Show boundary** in **Settings > Map > Look**.
 
 ## Drop a pin
 

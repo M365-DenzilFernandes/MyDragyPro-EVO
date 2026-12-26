@@ -42,7 +42,7 @@ Spot other drivers on a live map of the server, then navigate or teleport to the
 
 ![The satellite map with red road-closed signs and a darker shade beyond the boundary, beside the Map settings page](images/15-Map-Settings.jpg)
 
-Switch on **Show boundary** to see where Free Roam ends: a red sign on each closed road, and the land beyond it a little darker. All the map's settings are on one page, with Look, Camera and Window buttons.
+**Show boundary** marks where Free Roam ends: a red sign on each closed road, and the land beyond it a little darker. All the map's settings are on one page, with Look, Camera and Window buttons.
 
 ![A zoomed-in night map with road-closed signs, a zoom slider and a scale in miles](images/14-Boundary-Zoom.jpg)
 

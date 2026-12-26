@@ -40,6 +40,7 @@ The RPM gauge follows your car's redline.
 
 - **Paint:** the color of your car's picture in the Drivers list. Your car itself doesn't change.
 - **One-touch signal:** tap the turn signal once. Choose **Blinks** to set how many times it blinks, or **Steering** so it stops after you turn the wheel past your chosen angle and come back.
+- **Blinks** goes from 1 to 10. The **Steering** angle goes from 5 to 180 degrees and starts at 20. Choose a lower number if the signal keeps going after a gentle turn.
 - **Light show:** Tide, Heart, Pinball, Voodoo or Police. Try it with **Test show**, and set a **Show key** to start it while driving.
 
 ## Colors
