@@ -10,7 +10,7 @@ Also on [assetto.club](https://assetto.club/mods/mydragypro-free-roam-companion-
 
 [Guides](guides/README.md) · [Install](#install) · [Troubleshooting](#troubleshooting) · [Known issues](#known-issues) · [Coming next](#coming-next) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
 
-![In the car on a forest road, a new best 0-100 km/h run of 3.60 seconds with split times, under a purple timer header](images/1-New-Best.jpg)
+![MyDragyPro: find your friends, drive there. Map, chat and Dragy timer on a phone inside Assetto Corsa EVO](images/24-Cover.jpg)
 
 Free Roam is 40 x 40 km with hundreds of drivers online. MyDragyPro helps you find your people in it. Star the drivers you care about, and the phone does the rest.
 
@@ -21,6 +21,10 @@ Free Roam is 40 x 40 km with hundreds of drivers online. MyDragyPro helps you fi
 - **Drivers:** see who's in the lobby, how far away they are, and what they're driving.
 - **Chat:** show only messages from your favorites, instead of scrolling through the whole server.
 - **Pop out:** put the driver list and chat anywhere on your screen.
+
+![Chat search: the game's chat fades fast and can't be searched, this one waits for you](images/25-Chat.jpg)
+
+![The Chat window showing which world you are in, with a tap to switch](images/26-Worlds.jpg)
 
 <p align="center"><img src="images/8-Drivers.jpg" width="300" alt="Drivers page listing 163 drivers in the lobby, sorted by nearest, with each driver's car and distance"></p>
 
@@ -43,6 +47,8 @@ Spot other drivers on a live map of the server, then navigate or teleport to the
 ![The satellite map with red road-closed signs and a darker shade beyond the boundary, beside the Map settings page](images/15-Map-Settings.jpg)
 
 **Show boundary** marks where Free Roam ends: a red sign on each closed road, and the land beyond it a little darker. All the map's settings are on one page, with Look, Camera and Window buttons.
+
+![A red road-closed sign on the map with the note Road closed ahead](images/27-Boundary.jpg)
 
 ![A zoomed-in night map with road-closed signs, a zoom slider and a scale in miles](images/14-Boundary-Zoom.jpg)
 
@@ -69,6 +75,8 @@ The solid line leads to your destination and the dashed one shows where you've d
 - **New best at a glance:** the header turns purple and shows how much faster you were.
 - **Slope check:** works on nearly every road. A downhill of more than 1% doesn't count, so your best is a fair one. If the slope can't be checked, the run counts but is marked.
 - **Achievements:** 12 badges and 55 levels to earn, across 77 cars. Earned badges light up and your progress shows under each one, so there's always a next goal to chase.
+
+![In the car on a forest road, a new best 0-100 km/h run of 3.60 seconds with split times, under a purple timer header](images/1-New-Best.jpg)
 
 ### Make it yours
 
