@@ -163,6 +163,8 @@ First in line:
 | :---: | :---: |
 | <img src="images/22-Run-Slip.jpg" width="300" alt="Test version of a quarter mile run slip with a graph of speed, height and G-force"> | <img src="images/21-Run-On-Map.jpg" width="300" alt="Test version of the map showing a quarter mile run as a colored line, with a card giving the time and records"> |
 
+![Test version of a quarter mile run drawn on the full screen map from start to finish, with the run slip open beside it](images/23-Run-Big-Map.jpg)
+
 Also on the list:
 
 - Making the app lighter, to help with stutter where it can
