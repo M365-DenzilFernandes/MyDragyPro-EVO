@@ -157,6 +157,12 @@ First in line:
 - Your Dragy runs drawn on the map
 - Sharper text on 1080p screens
 
+**A peek at v1.1.3.** These are from a test version, so looks and features are subject to change.
+
+| Run slip with a graph | Your run drawn on the map |
+| :---: | :---: |
+| <img src="images/22-Run-Slip.jpg" width="300" alt="Test version of a quarter mile run slip with a graph of speed, height and G-force"> | <img src="images/21-Run-On-Map.jpg" width="300" alt="Test version of the map showing a quarter mile run as a colored line, with a card giving the time and records"> |
+
 Also on the list:
 
 - Making the app lighter, to help with stutter where it can
