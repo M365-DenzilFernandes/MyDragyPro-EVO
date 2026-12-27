@@ -8,11 +8,47 @@
 
 Also on [assetto.club](https://assetto.club/mods/mydragypro-free-roam-companion-byoq).
 
-[Guides](guides/README.md) · [Install](#install) · [Troubleshooting](#troubleshooting) · [Known issues](#known-issues) · [Coming next](#coming-next) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
+[New in v1.1.3](#new-in-v113) · [Guides](guides/README.md) · [Install](#install) · [Troubleshooting](#troubleshooting) · [Known issues](#known-issues) · [Coming next](#coming-next) · [Discord](https://discord.mydragypro.com) · [Patreon](https://www.patreon.com/c/DNO1320)
 
 ![MyDragyPro: find your friends, drive there. Map, chat and Dragy timer on a phone inside Assetto Corsa EVO](images/24-Cover.jpg)
 
 Free Roam is 40 x 40 km with hundreds of drivers online. MyDragyPro helps you find your people in it. Star the drivers you care about, and the phone does the rest.
+
+## New in v1.1.3
+
+### Turn directions
+
+Set a route and the map tells you when to turn, including at roundabouts, and when to make a U-turn if you miss one. Keep the directions at the top of the map, or pop them out and drag them where you like. They work with your routes and while you track a driver.
+
+### Make your own routes
+
+![The route editor in Nav with numbered pins, Loop and One way buttons, and the same loop drawn on the map](images/28-Route-Maker.jpg)
+
+Build a cruise from your saved places, taps on the full screen map, or where your car is. Name it, choose a loop or one way, and drive it pin by pin with turn directions. You find it again under **My routes** in Nav.
+
+### Switch cars from your phone
+
+![Switch cars from your phone: pick one of your own cars and press Drive this car](images/29-Switch-Cars.jpg)
+
+No garage menus. Pick one of your cars on the **Car** tab, press **Drive this car**, and you're in it, in the same lobby and close to where you were.
+
+### Run slips, and your runs on the map
+
+![A run slip with speed, height and G on one graph, and the splits below](images/30-Run-Slip.jpg)
+
+![Your best runs drawn on the road, with a card showing time, best and record](images/31-Runs-on-Map.jpg)
+
+Each best run keeps a slip with its graph and splits, and is drawn on the road where you did it.
+
+### Also new
+
+![The tire widget with a small car showing beams, turn signals, brake lights and damage](images/32-Tire-Widget.jpg)
+
+- **Your car at a glance:** the tire widget shows your lights and damage.
+- **Sharp text:** clearer small letters, on by itself on 1080p screens.
+- **Light show:** two new patterns, Wigwag and Redline, and it starts the moment you honk. Fast flashing lights can trigger seizures in people with photosensitive epilepsy.
+- **Check for updates:** a button that tells you if a newer version is out.
+- **Fixed:** at a scale under 100%, the phone now drags all the way to the right edge.
 
 ## What it does
 
@@ -66,14 +102,14 @@ Search places, set a route, and see a dashed trail of where you've been. You can
 
 <p align="center"><img src="images/2-Route-and-Trail.jpg" width="300" alt="Nav page with a solid route line, a dashed trail with donuts, and pills showing 320 m to go and a 770 m trail"></p>
 
-The solid line leads to your destination and the dashed one shows where you've driven, donuts and all. Each has a pill with its distance and an X to clear it, so you can find your way there and retrace it.
+The solid line leads to your destination and the dashed one shows where you've driven, donuts and all. Each has a pill with its distance and an X to clear it, so you can find your way there and retrace it. Clearing the trail takes a second press, and it keeps every road you drive across the whole map.
 
 ### Time your runs
 
 - **Dragy timer:** eight modes, from 0-60 mph and 0-100 km/h to the 1/4 and 1/2 mile.
 - **Split times:** see the time at each step of the run, so you know where you gained or lost.
 - **New best at a glance:** the header turns purple and shows how much faster you were.
-- **Slope check:** works on nearly every road. A downhill of more than 1% doesn't count, so your best is a fair one. If the slope can't be checked, the run counts but is marked.
+- **Slope check:** a run counts only when its slope could be checked, and a downhill of more than 1% doesn't count, so your best is a fair one. Bests saved earlier without a checked slope are removed; badge levels you've earned stay.
 - **Achievements:** 12 badges and 55 levels to earn, across 77 cars. Earned badges light up and your progress shows under each one, so there's always a next goal to chase.
 
 ![In the car on a forest road, a new best 0-100 km/h run of 3.60 seconds with split times, under a purple timer header](images/1-New-Best.jpg)
@@ -153,27 +189,13 @@ Still stuck? Tell us on [Discord](https://discord.mydragypro.com) which other mo
 
 ## Known issues
 
-- **Text can look small or blurry on a 1080p screen.** You can make the phone bigger in **Settings** with **Scale**, up to 1.30, though we haven't been able to try that on a 1080p screen. Sharper text is planned.
+- **Directions don't know one-way roads.** They also have no street names. A route takes the shortest way between pins.
+- **Some runs can't be checked for slope** and don't count, for example near bridges. The app can check most Eifel roads; on other tracks, runs don't count yet.
+- **Small text on a 1080p screen:** the new **Sharp text** switch should help. Tell us on [Discord](https://discord.mydragypro.com) how it looks.
 
 ## Coming next
 
 Ideas on the list. None has a date, and some depend on what the game allows.
-
-First in line:
-
-- A run slip with a graph for your Dragy runs
-- Your Dragy runs drawn on the map
-- Sharper text on 1080p screens
-
-**A peek at v1.1.3.** These are from a test version, so looks and features are subject to change.
-
-| Run slip with a graph | Your run drawn on the map |
-| :---: | :---: |
-| <img src="images/22-Run-Slip.jpg" width="300" alt="Test version of a quarter mile run slip with a graph of speed, height and G-force"> | <img src="images/21-Run-On-Map.jpg" width="300" alt="Test version of the map showing a quarter mile run as a colored line, with a card giving the time and records"> |
-
-![Test version of a quarter mile run drawn on the full screen map from start to finish, with the run slip open beside it](images/23-Run-Big-Map.jpg)
-
-Also on the list:
 
 - Making the app lighter, to help with stutter where it can
 - The phone and gauges on the Racing HUD
