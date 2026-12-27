@@ -6,7 +6,7 @@ Press the gear at the top of the phone. Type in **Search settings** to find anyt
 
 | Page | What's in it |
 | --- | --- |
-| First page | Phone scale, text size, opacity and color scheme |
+| First page | Phone scale, text size, opacity, Sharp text and color scheme |
 | Units | Speed and distance, temperature, tire pressure and boost |
 | More colors | A color for each tab and the trail |
 | Dash | Widget positions and status messages |
@@ -14,7 +14,16 @@ Press the gear at the top of the phone. Type in **Search settings** to find anyt
 | Map | **Look** (style, names, boundary, trail), **Camera** (how it turns, zooms and follows) and **Window** (shape and size) |
 | Chat | The game's chat and long messages |
 | Car | Opens the Car tab |
-| System and help | Sounds, first-time guide, map recovery, phone key, reload and About |
+| System and help | Sounds, first-time guide, map recovery, phone key and reload |
+| About and updates | Your version, **Check for updates** and support |
+
+## Small text looks soft?
+
+**Sharp text** on the first Settings page draws small letters more clearly. It switches itself on for 1080p screens.
+
+## Updates
+
+**Settings > About and updates > Check for updates** opens the website, which knows the newest version. The app itself can't go online. Once your version is 30 days old, a note on Dash reminds you to look.
 
 ## If something is stuck
 

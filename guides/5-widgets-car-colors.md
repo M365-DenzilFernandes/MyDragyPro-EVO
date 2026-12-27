@@ -4,9 +4,11 @@
 
 ![Widgets around the screen](../images/10-Widgets.jpg)
 
-On **Dash**, switch each widget on or off: **Speed**, **RPM**, **G-Force**, **Boost**, **Tires**, **Pedals** and **Driver** (your name and car). Drag a widget to move it. Hold the pointer over **Tires** or **Pedals** to show their buttons and sliders for size and glass. The Pedals graph also has width and height sliders, and shows your steering.
+On **Dash**, switch each widget on or off: **Speed**, **RPM**, **G-Force**, **Boost**, **Tires**, **Damage**, **Pedals** and **Driver** (your name and car). Drag a widget to move it. Hold the pointer over **Tires** or **Pedals** to show their buttons and sliders for size and glass. The Pedals graph also has width and height sliders, and shows your steering.
 
 ![The pedal and steering graph while driving](../images/19-Driving.jpg)
+
+The car on the tire widget shows your headlights, turn signals and brake lights. **Damage** colors the damaged parts of that car, up to red for the worst, and marks a damaged suspension. With **Tires** off, you see only the car.
 
 ### Use only what works for you
 
@@ -26,7 +28,7 @@ These are suggestions. Try them and keep what you like.
 
 The app keeps one widget layout for all views.
 
-**Layout** lets you:
+**Settings > Dash** holds the widget layout, where you can:
 
 - go back to the starting layout, or return to your own,
 - move G-Force together with the speedometer, and Boost together with the RPM gauge,
@@ -38,12 +40,30 @@ The RPM gauge follows your car's redline.
 
 ## Car
 
+### My garage
+
+<p align="center"><img src="../images/28-My-Garage.jpg" width="300" alt="Car tab with My garage: a Ferrari 296 GT3 picked among your own cars, above a Drive this car button"></p>
+
+Switch between your own cars from the phone, without going to the garage:
+
+1. Open the **Car** tab.
+2. Under **My garage**, use the arrows, or click the picture at either side, to pick a car.
+3. Press **Drive this car**. If you're moving, press it a second time to confirm.
+
+You get the new car right away and start at the place closest to where you were, in the same lobby. The line under the button names that place before you switch. It's usually not the exact spot.
+
+You can't switch during an activity: finish or leave it first.
+
+### Paint, signal and light show
+
 <p align="center"><img src="../images/20-Car.jpg" width="300" alt="Car tab with the paint choice, the one-touch signal set to Steering with a 10 degree wheel angle, and the light show"></p>
 
 - **Paint:** the color of your car's picture in the Drivers list. Your car itself doesn't change.
 - **One-touch signal:** tap the turn signal once. Choose **Blinks** to set how many times it blinks, or **Steering** so it stops after you turn the wheel past your chosen angle and come back.
 - **Blinks** goes from 1 to 10. With **Steering**, the **Wheel angle** slider goes from 5 to 180 degrees and starts at 20. Choose a lower number if the signal keeps going after a gentle turn.
-- **Light show:** Tide, Heart, Pinball, Voodoo or Police. Try it with **Test show**, and set a **Show key** to start it while driving.
+- **Light show:** Tide, Heart, Wigwag, Redline or Police. Try it with **Test show**, and set a **Show key** to start it while driving.
+
+> **Warning:** the light show flashes fast. Flashing lights can trigger seizures in people with photosensitive epilepsy.
 
 ## Colors
 

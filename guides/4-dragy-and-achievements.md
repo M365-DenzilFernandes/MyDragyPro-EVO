@@ -17,8 +17,18 @@ The eight modes are 0-100, 100-200 and 200-250 km/h, 0-60, 60-130 and 100-150 mp
 
 - The header turns **purple** while you're ahead of your best.
 - **NEW BEST** means you beat your best in this car and mode.
-- A run **downhill by more than 1%** doesn't count. If the slope can't be checked, the run counts and is marked.
+- A run counts only when its slope has been checked. A run **downhill by more than 1%** doesn't count.
+- **Slope not verified** means the app couldn't check it, for example near a bridge, off the road or too close to the 1% limit. The run doesn't count.
+- Slopes can be checked on most Eifel roads. On other tracks, runs don't count yet.
 - A run also doesn't count if you change car during it.
+
+## Run slip
+
+<p align="center"><img src="../images/22-Run-Slip.jpg" width="300" alt="Run slip for a 1/4 mile run with a graph of speed, height and G, and the split times"></p>
+
+The run slip shows one run like a report: a graph of speed, height and G, the distance, time, slope and split times. It keeps your best run for each car and mode, and the last run of each mode, even one that didn't count.
+
+Open it from a run's card on the map, or from your car's **Best runs** page in Achievements.
 
 ## Achievements
 

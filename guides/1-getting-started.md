@@ -29,7 +29,7 @@ The first time, a short guide points out the main buttons while your car stands 
 | **Drivers** | Everyone in the lobby |
 | **Nav** | The map and a list of places |
 | **Chat** | Server chat, worlds and weather votes |
-| **Car** | Your paint in the list, turn signal and light show |
+| **Car** | Your garage, paint in the list, turn signal and light show |
 
 The top of the phone shows the time and air temperature at the track.
 
