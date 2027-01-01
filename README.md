@@ -216,8 +216,6 @@ MyDragyPro is made by DNO. You can support it on [Patreon](https://www.patreon.c
 
 ## Credits
 
-Inspired by [EvoNav](https://www.overtake.gg/downloads/evonav-free-roam-minimap-navigation.89736/) by dham97. Thank you!
-
 Aerial photos: ©GeoBasis-DE / LVermGeoRP 2026, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), [www.lvermgeo.rlp.de](https://www.lvermgeo.rlp.de) (data modified). Contains modified Copernicus Sentinel data 2025.
 
 Heights: ©GeoBasis-DE / LVermGeoRP 2025, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0), [www.lvermgeo.rlp.de](https://www.lvermgeo.rlp.de) (data modified); Geobasis NRW (dl-de/zero-2-0). Taken from [Mapterhorn](https://mapterhorn.com).
